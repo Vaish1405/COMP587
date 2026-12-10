@@ -1,7 +1,0 @@
-target/
-.maven-cache/
-.idea/
-*.iml
-.classpath
-.project
-.settings/
