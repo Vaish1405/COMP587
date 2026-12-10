@@ -1,0 +1,35 @@
+# Python generated files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Pytest cache
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# macOS files
+.DS_Store
+
+# IDE files
+.idea/
+.vscode/
+
+# Environment variables and secrets
+.env
+.env.*
+*.pem
+
+# Java generated files
+*.class
+target/
+build/
+.gradle/
+
+# Coverage generated files
+.coverage
+htmlcov/
