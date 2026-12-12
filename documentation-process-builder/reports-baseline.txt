@@ -1,0 +1,112 @@
+JUnit version 4.13.2
+.E.E.E.E.E.E.E.E
+Time: 0.037
+There were 8 failures:
+1) testScheduleGivesCancellationGuidance(MyThermoCLITest)
+java.io.IOException: Cannot run program "python": Exec failed, error: 2 (No such file or directory) 
+	at java.base/java.lang.ProcessBuilder.start(ProcessBuilder.java:1112)
+	at java.base/java.lang.ProcessBuilder.start(ProcessBuilder.java:1046)
+	at MyThermoCLITest.runApp(MyThermoCLITest.java:22)
+	at MyThermoCLITest.testScheduleGivesCancellationGuidance(MyThermoCLITest.java:81)
+	... 30 trimmed
+Caused by: java.io.IOException: Exec failed, error: 2 (No such file or directory) 
+	at java.base/java.lang.ProcessImpl.forkAndExec(Native Method)
+	at java.base/java.lang.ProcessImpl.<init>(ProcessImpl.java:300)
+	at java.base/java.lang.ProcessImpl.start(ProcessImpl.java:231)
+	at java.base/java.lang.ProcessBuilder.start(ProcessBuilder.java:1078)
+	... 34 more
+2) testMissingStartTimeMessage(MyThermoCLITest)
+java.io.IOException: Cannot run program "python": Exec failed, error: 2 (No such file or directory) 
+	at java.base/java.lang.ProcessBuilder.start(ProcessBuilder.java:1112)
+	at java.base/java.lang.ProcessBuilder.start(ProcessBuilder.java:1046)
+	at MyThermoCLITest.runApp(MyThermoCLITest.java:22)
+	at MyThermoCLITest.testMissingStartTimeMessage(MyThermoCLITest.java:55)
+	... 30 trimmed
+Caused by: java.io.IOException: Exec failed, error: 2 (No such file or directory) 
+	at java.base/java.lang.ProcessImpl.forkAndExec(Native Method)
+	at java.base/java.lang.ProcessImpl.<init>(ProcessImpl.java:300)
+	at java.base/java.lang.ProcessImpl.start(ProcessImpl.java:231)
+	at java.base/java.lang.ProcessBuilder.start(ProcessBuilder.java:1078)
+	... 34 more
+3) testInvalidInputResponse(MyThermoCLITest)
+java.io.IOException: Cannot run program "python": Exec failed, error: 2 (No such file or directory) 
+	at java.base/java.lang.ProcessBuilder.start(ProcessBuilder.java:1112)
+	at java.base/java.lang.ProcessBuilder.start(ProcessBuilder.java:1046)
+	at MyThermoCLITest.runApp(MyThermoCLITest.java:22)
+	at MyThermoCLITest.testInvalidInputResponse(MyThermoCLITest.java:48)
+	... 30 trimmed
+Caused by: java.io.IOException: Exec failed, error: 2 (No such file or directory) 
+	at java.base/java.lang.ProcessImpl.forkAndExec(Native Method)
+	at java.base/java.lang.ProcessImpl.<init>(ProcessImpl.java:300)
+	at java.base/java.lang.ProcessImpl.start(ProcessImpl.java:231)
+	at java.base/java.lang.ProcessBuilder.start(ProcessBuilder.java:1078)
+	... 34 more
+4) testInvalidTemperatureMessage(MyThermoCLITest)
+java.io.IOException: Cannot run program "python": Exec failed, error: 2 (No such file or directory) 
+	at java.base/java.lang.ProcessBuilder.start(ProcessBuilder.java:1112)
+	at java.base/java.lang.ProcessBuilder.start(ProcessBuilder.java:1046)
+	at MyThermoCLITest.runApp(MyThermoCLITest.java:22)
+	at MyThermoCLITest.testInvalidTemperatureMessage(MyThermoCLITest.java:69)
+	... 30 trimmed
+Caused by: java.io.IOException: Exec failed, error: 2 (No such file or directory) 
+	at java.base/java.lang.ProcessImpl.forkAndExec(Native Method)
+	at java.base/java.lang.ProcessImpl.<init>(ProcessImpl.java:300)
+	at java.base/java.lang.ProcessImpl.start(ProcessImpl.java:231)
+	at java.base/java.lang.ProcessBuilder.start(ProcessBuilder.java:1078)
+	... 34 more
+5) testInvalidTimeMessage(MyThermoCLITest)
+java.io.IOException: Cannot run program "python": Exec failed, error: 2 (No such file or directory) 
+	at java.base/java.lang.ProcessBuilder.start(ProcessBuilder.java:1112)
+	at java.base/java.lang.ProcessBuilder.start(ProcessBuilder.java:1046)
+	at MyThermoCLITest.runApp(MyThermoCLITest.java:22)
+	at MyThermoCLITest.testInvalidTimeMessage(MyThermoCLITest.java:62)
+	... 30 trimmed
+Caused by: java.io.IOException: Exec failed, error: 2 (No such file or directory) 
+	at java.base/java.lang.ProcessImpl.forkAndExec(Native Method)
+	at java.base/java.lang.ProcessImpl.<init>(ProcessImpl.java:300)
+	at java.base/java.lang.ProcessImpl.start(ProcessImpl.java:231)
+	at java.base/java.lang.ProcessBuilder.start(ProcessBuilder.java:1078)
+	... 34 more
+6) testRangeConfirmation(MyThermoCLITest)
+java.io.IOException: Cannot run program "python": Exec failed, error: 2 (No such file or directory) 
+	at java.base/java.lang.ProcessBuilder.start(ProcessBuilder.java:1112)
+	at java.base/java.lang.ProcessBuilder.start(ProcessBuilder.java:1046)
+	at MyThermoCLITest.runApp(MyThermoCLITest.java:22)
+	at MyThermoCLITest.testRangeConfirmation(MyThermoCLITest.java:75)
+	... 30 trimmed
+Caused by: java.io.IOException: Exec failed, error: 2 (No such file or directory) 
+	at java.base/java.lang.ProcessImpl.forkAndExec(Native Method)
+	at java.base/java.lang.ProcessImpl.<init>(ProcessImpl.java:300)
+	at java.base/java.lang.ProcessImpl.start(ProcessImpl.java:231)
+	at java.base/java.lang.ProcessBuilder.start(ProcessBuilder.java:1078)
+	... 34 more
+7) testHelpMessage(MyThermoCLITest)
+java.io.IOException: Cannot run program "python": Exec failed, error: 2 (No such file or directory) 
+	at java.base/java.lang.ProcessBuilder.start(ProcessBuilder.java:1112)
+	at java.base/java.lang.ProcessBuilder.start(ProcessBuilder.java:1046)
+	at MyThermoCLITest.runApp(MyThermoCLITest.java:22)
+	at MyThermoCLITest.testHelpMessage(MyThermoCLITest.java:40)
+	... 30 trimmed
+Caused by: java.io.IOException: Exec failed, error: 2 (No such file or directory) 
+	at java.base/java.lang.ProcessImpl.forkAndExec(Native Method)
+	at java.base/java.lang.ProcessImpl.<init>(ProcessImpl.java:300)
+	at java.base/java.lang.ProcessImpl.start(ProcessImpl.java:231)
+	at java.base/java.lang.ProcessBuilder.start(ProcessBuilder.java:1078)
+	... 34 more
+8) testResetConfirmation(MyThermoCLITest)
+java.io.IOException: Cannot run program "python": Exec failed, error: 2 (No such file or directory) 
+	at java.base/java.lang.ProcessBuilder.start(ProcessBuilder.java:1112)
+	at java.base/java.lang.ProcessBuilder.start(ProcessBuilder.java:1046)
+	at MyThermoCLITest.runApp(MyThermoCLITest.java:22)
+	at MyThermoCLITest.testResetConfirmation(MyThermoCLITest.java:90)
+	... 30 trimmed
+Caused by: java.io.IOException: Exec failed, error: 2 (No such file or directory) 
+	at java.base/java.lang.ProcessImpl.forkAndExec(Native Method)
+	at java.base/java.lang.ProcessImpl.<init>(ProcessImpl.java:300)
+	at java.base/java.lang.ProcessImpl.start(ProcessImpl.java:231)
+	at java.base/java.lang.ProcessBuilder.start(ProcessBuilder.java:1078)
+	... 34 more
+
+FAILURES!!!
+Tests run: 8,  Failures: 8
+

@@ -1,0 +1,18 @@
+JUnit version 4.13.2
+............PERF unknown argument   samples(ms)=[38.6 38.7 38.2 38.3 38.6 38.5 36.9 40.4 38.3 48.1 ] min=36.9 max=48.1 avg=39.5 over2s=0 PASS
+.PERF invalid time       samples(ms)=[40.5 38.4 38.8 38.5 38.8 38.2 38.5 38.8 39.0 37.9 ] min=37.9 max=40.5 avg=38.7 over2s=0 PASS
+.PERF invalid temperature samples(ms)=[38.9 38.3 38.5 40.1 38.9 38.0 37.7 37.5 38.3 42.2 ] min=37.5 max=42.2 avg=38.9 over2s=0 PASS
+.PERF help               samples(ms)=[38.2 39.3 37.6 37.6 48.0 38.2 40.0 38.5 38.3 38.3 ] min=37.6 max=48.0 avg=39.4 over2s=0 PASS
+.PERF reset              samples(ms)=[39.2 38.3 39.4 73.8 40.3 37.7 38.3 37.3 47.8 37.4 ] min=37.3 max=73.8 avg=43.0 over2s=0 PASS
+.PERF default            samples(ms)=[41.9 40.7 44.0 37.6 37.1 36.6 38.4 36.9 37.4 76.6 ] min=36.6 max=76.6 avg=42.7 over2s=0 PASS
+.PERF set schedule       samples(ms)=[40.2 37.7 37.5 41.1 37.9 42.3 37.0 41.9 37.2 37.8 ] min=37.0 max=42.3 avg=39.1 over2s=0 PASS
+.PERF set range          samples(ms)=[37.3 37.7 45.8 36.8 37.2 43.0 37.1 38.1 43.6 37.9 ] min=36.8 max=45.8 avg=39.5 over2s=0 PASS
+.RESOURCE schedule runs=10 cpuSecondsTotal=0.3094 cpuSecondsAverage=0.0309 peakRSSBytes=17596416 (project observation budget: 64 MiB)
+.RELIABILITY mixed attempted=40 successfulRecoveries=20 stateConsistency=20 unexpectedFailures=0 timeouts=0
+.RELIABILITY valid attempted=20 successful=20 unexpected=0 timeouts=0
+..RELIABILITY invalid attempted=20 expectedRejections=20 crashes=0 timeouts=0
+.
+Time: 11.958
+
+OK (25 tests)
+
